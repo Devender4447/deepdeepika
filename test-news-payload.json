@@ -1,0 +1,9 @@
+{
+    "title_hi": "परीक्षण समाचार",
+    "title_en": "Test News",
+    "description_hi": "यह एक परीक्षण समाचार है जो एपीआई के माध्यम से जोड़ा गया है।",
+    "description_en": "This is a test news item added via API.",
+    "newspaper": "Test Newspaper",
+    "date": "11 फरवरी 2026",
+    "image_url": "/hindi-newspaper-article-clipping.jpg"
+}
